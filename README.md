@@ -22,7 +22,7 @@ Table admissions:
 - wrote a function (f\_unscramble_dates) which swaps discharge and admission dates if their difference comes out negative,
 - unified the spelling of department names,
 - wrote an integrity check for future records which returns an error message and a list of IDs if a misspelled department name cannot be categorised into one of the known department names,
-- wrote an integrity check on the foreign key which returns an error message and a table of faulty records if any values in the column patient_id cannot be found in the primary key column of the table patients,
+- wrote an integrity check on the foreign key which returns an error message and a table of faulty records if any values in the column \[patient_id\] cannot be found in the primary key column of the table patients,
 - removed all rows whose foreign key leads nowhere.
 
 Table billing:
