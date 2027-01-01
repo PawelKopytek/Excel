@@ -1,5 +1,7 @@
 # Excel project - data cleaning and report
 
+__A report on hospital admissions.__ Both an xslx and pdf versions are available here. The table "Top 10 patients with the biggest sum of outstanding payments" expands to reveal charge types in the middle column - this is the only feature that's lost in the pdf version.
+
 ## Data source:
 - synthetic, created by: Nudrat Abbas (www.kaggle.com/nudratabbas),
 - accessed: 15.12.2026,
